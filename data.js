@@ -1,8 +1,8 @@
 var APP_DATA = {
   "scenes": [
     {
-      "id": "0-prayer",
-      "name": "PRAYER",
+      "id": "0-payer",
+      "name": "payer",
       "levels": [
         {
           "tileSize": 256,
